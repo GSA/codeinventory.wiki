@@ -2,6 +2,8 @@ CodeInventory is a [Ruby gem](https://rubygems.org/) designed to automate the ta
 
 Some agencies may have source code stored in multiple disparate locations. CodeInventory helps agencies automatically harvest metadata from these locations and output it in one consistent format (e.g., a code.json file).
 
+[[images/logical_diagram.png]]
+
 ## How it Works
 
 1. You provide CodeInventory with a list of [[sources]]. A *source* is essentially a plugin to CodeInventory that knows how to harvest source code metadata from a specific place and return it to CodeInventory.
